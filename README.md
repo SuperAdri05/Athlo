@@ -1,9 +1,25 @@
-# Athlo
+<p align="center">
+  <img src="./assets/athlo-cover.jpg" alt="Athlo — Android Fitness Tracking with GPS Maps & AI" width="100%" />
+</p>
 
-**Android Fitness Tracking App with GPS Maps & AI Coaching**  
-*Aplicación Android de seguimiento fitness con mapas GPS y asistente de IA*
+<h1 align="center">Athlo</h1>
 
-[English](#english) · [Español](#español)
+<p align="center">
+  <b>Android Fitness Tracking App with GPS Maps & AI Coaching</b><br />
+  <i>Aplicación Android de seguimiento fitness con mapas GPS y asistente de IA</i>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Kotlin-0F172A?style=flat-square&logo=kotlin&logoColor=A78BFA" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Jetpack_Compose-0F172A?style=flat-square&logo=jetpackcompose&logoColor=38BDF8" alt="Jetpack Compose" />
+  <img src="https://img.shields.io/badge/MapLibre-0F172A?style=flat-square&logo=mapbox&logoColor=22D3EE" alt="MapLibre" />
+  <img src="https://img.shields.io/badge/Firebase-0F172A?style=flat-square&logo=firebase&logoColor=FB923C" alt="Firebase" />
+  <img src="https://img.shields.io/badge/Room-0F172A?style=flat-square&logo=android&logoColor=34D399" alt="Room" />
+</p>
+
+<p align="center">
+  <a href="#english"><b>🇬🇧 English</b></a> &nbsp;·&nbsp; <a href="#español"><b>🇪🇸 Español</b></a>
+</p>
 
 ---
 
