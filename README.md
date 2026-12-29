@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/athlo-cover.jpg" alt="Athlo — Android Fitness Tracking with GPS Maps & AI" width="100%" />
+  <img src="./assets/card-athlo.svg" alt="Athlo — Android Fitness Tracking with GPS Maps & AI" width="88%" />
 </p>
 
 <h1 align="center">Athlo</h1>

@@ -1,0 +1,70 @@
+<svg width="640" height="300" viewBox="0 0 640 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="atBg" x1="0" y1="0" x2="640" y2="300" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0D1017"/>
+      <stop offset="100%" stop-color="#171422"/>
+    </linearGradient>
+    <linearGradient id="gpsRoute" x1="48" y1="210" x2="310" y2="90" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FB7185"/>
+      <stop offset="55%" stop-color="#F97316"/>
+      <stop offset="100%" stop-color="#22D3EE"/>
+    </linearGradient>
+    <pattern id="mapGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#94A3B8" stroke-opacity="0.08" stroke-width="1"/>
+    </pattern>
+    <clipPath id="atClip">
+      <rect width="640" height="300" rx="16"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#atClip)">
+    <rect width="640" height="300" fill="url(#atBg)"/>
+    <!-- Topbar -->
+    <rect width="640" height="38" fill="#0F172A"/>
+    <line x1="0" y1="38" x2="640" y2="38" stroke="#1E293B" stroke-width="1"/>
+    <circle cx="22" cy="19" r="5" fill="#475569"/>
+    <circle cx="38" cy="19" r="5" fill="#475569"/>
+    <circle cx="54" cy="19" r="5" fill="#475569"/>
+    <text x="76" y="23" fill="#94A3B8" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12">SuperAdri05 / Athlo · Android</text>
+    <rect x="502" y="9" width="120" height="20" rx="10" fill="#881337" fill-opacity="0.4" stroke="#FB7185" stroke-opacity="0.6"/>
+    <text x="562" y="23" text-anchor="middle" fill="#FDA4AF" font-family="Inter, sans-serif" font-size="10.5" font-weight="700">OPEN SOURCE</text>
+
+    <!-- Left Card: MapLibre GPS Route Panel -->
+    <rect x="24" y="56" width="320" height="202" rx="12" fill="#0A0F1A" stroke="#1E293B"/>
+    <rect x="24" y="56" width="320" height="146" rx="12" fill="url(#mapGrid)"/>
+    <!-- Subtle Map Roads -->
+    <path d="M 24 110 L 344 134 M 120 56 L 96 202 M 235 56 L 260 202 M 24 170 L 344 156" stroke="#334155" stroke-opacity="0.45" stroke-width="1.2"/>
+    <!-- GPS Route Line -->
+    <path d="M 56 178 C 92 164, 108 118, 152 126 C 194 134, 212 168, 252 142 C 282 122, 294 94, 314 86" stroke="url(#gpsRoute)" stroke-width="3.5" stroke-linecap="round" fill="none"/>
+    <circle cx="56" cy="178" r="5" fill="#FB7185"/>
+    <circle cx="314" cy="86" r="5.5" fill="#22D3EE"/>
+    <circle cx="314" cy="86" r="12" fill="#22D3EE" fill-opacity="0.22"/>
+    <rect x="38" y="68" width="114" height="22" rx="6" fill="#0F172A" fill-opacity="0.9" stroke="#334155"/>
+    <text x="95" y="83" text-anchor="middle" fill="#E2E8F0" font-family="ui-monospace, monospace" font-size="10">MapLibre GPS</text>
+
+    <!-- Workout Metrics Strip -->
+    <line x1="24" y1="202" x2="344" y2="202" stroke="#1E293B"/>
+    <text x="42" y="224" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">DISTANCE</text>
+    <text x="42" y="244" fill="#F8FAFC" font-family="Inter, sans-serif" font-size="15" font-weight="700">5.42 km</text>
+    <text x="148" y="224" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">AVG PACE</text>
+    <text x="148" y="244" fill="#22D3EE" font-family="Inter, sans-serif" font-size="15" font-weight="700">4:48 /km</text>
+    <text x="254" y="224" fill="#64748B" font-family="ui-monospace, monospace" font-size="9.5">SERVICE</text>
+    <text x="254" y="244" fill="#FB7185" font-family="Inter, sans-serif" font-size="13" font-weight="700">Live GPS</text>
+
+    <!-- Right Column: Architecture Stack Cards -->
+    <rect x="360" y="56" width="256" height="58" rx="10" fill="#121827" stroke="#A78BFA" stroke-opacity="0.35"/>
+    <text x="376" y="79" fill="#C4B5FD" font-family="ui-monospace, monospace" font-size="10" font-weight="700">ANDROID UI</text>
+    <text x="376" y="100" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">Kotlin · Jetpack Compose · M3</text>
+
+    <rect x="360" y="128" width="256" height="58" rx="10" fill="#121827" stroke="#FB923C" stroke-opacity="0.35"/>
+    <text x="376" y="151" fill="#FDBA74" font-family="ui-monospace, monospace" font-size="10" font-weight="700">OFFLINE &amp; CLOUD SYNC</text>
+    <text x="376" y="172" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">Room DB · Firebase Auth/Firestore</text>
+
+    <rect x="360" y="200" width="256" height="58" rx="10" fill="#121827" stroke="#22D3EE" stroke-opacity="0.35"/>
+    <text x="376" y="223" fill="#67E8F9" font-family="ui-monospace, monospace" font-size="10" font-weight="700">AI FITNESS COACH</text>
+    <text x="376" y="244" fill="#F1F5F9" font-family="Inter, sans-serif" font-size="13" font-weight="600">OpenRouter · Mistral 7B Chat</text>
+
+    <!-- Footer Bar -->
+    <text x="24" y="282" fill="#64748B" font-family="ui-monospace, monospace" font-size="11">github.com/SuperAdri05/Athlo · Legacy Android Project</text>
+    <rect x="0.75" y="0.75" width="638.5" height="298.5" rx="15.25" stroke="#FB7185" stroke-opacity="0.24" stroke-width="1.5"/>
+  </g>
+</svg>
